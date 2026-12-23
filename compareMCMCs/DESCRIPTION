@@ -13,6 +13,7 @@ Description: Manages comparison of MCMC performance metrics from multiple MCMC a
 License: BSD_3_clause + file LICENSE | GPL (>= 2)
 Encoding: UTF-8
 Depends:
+    R (>= 4.1.0),
     nimble
 Imports:
     R6,
